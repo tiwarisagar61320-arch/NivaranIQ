@@ -1,0 +1,8 @@
+{
+  "name": "Remix NivaranIQ",
+  "description": "AI-powered Grievance Root-Cause Intelligence and Repeat-Complaint Prevention Platform for municipal water supply services in Bhopal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
